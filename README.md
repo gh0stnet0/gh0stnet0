@@ -87,4 +87,4 @@ If you need to reach us, you already know how.
 
 ---
 
-<div align="right"><sub>gh0stnet — est. 2024 // 970block</sub></div>
+<div align="right"><sub>gh0stnet — est. 2026</sub></div>
